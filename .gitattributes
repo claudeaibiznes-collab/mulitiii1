@@ -1,0 +1,5 @@
+# Windows/Mac/Linux orasida satr oxiri (CRLF/LF) muammosini oldini oladi
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.mp3 binary
